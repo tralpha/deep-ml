@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:57:35.020Z",
+  "generated_at": "2026-12-12T13:52:04.293Z",
   "items": {
     "problem:134": {
       "kind": "problem",
@@ -23,9 +23,9 @@
       "url": "https://www.deep-ml.com/problems/491",
       "path": "problems/0491-build-a-transformer-encoder-layer",
       "first_solved_at": "2026-10-11T07:53:03.169Z",
-      "last_pushed_at": "2026-10-11T07:53:03.169Z",
+      "last_pushed_at": "2026-12-12T13:52:02.369Z",
       "language": "python",
-      "lines": 56
+      "lines": 52
     },
     "problem:76": {
       "kind": "problem",
